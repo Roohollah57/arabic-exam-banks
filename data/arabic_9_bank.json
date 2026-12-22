@@ -2,8 +2,7 @@
 "grade": 9,
   "subject": "عربی",
   "version": "1405.1",
-  "questions":
-  [
+  "questions": [
   {
       "id": "ar9_d01_q01",
       "lesson": 1,
@@ -5540,6 +5539,7 @@
       "answer": "صفت برای «جُنُودُنَا»",
       "explanation": "به معنای سربازان دلیر ما است.",
       "source_file": "nohom-arabi-1405.pdf"
+    },
     }
   ]
 }
