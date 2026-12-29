@@ -1,17 +1,16 @@
 {
   "metadata": {
-    "title": "بانک سؤالات عربی پایه هشتم - نوبت اول",
+    "title": "بانک سؤالات عربی پایه هشتم - درس ۱ تا ۱۰",
     "grade": 8,
     "subject": "arabic",
-    "term": 1,
-    "version": "3.0.0",
+    "version": "4.0.0",
     "created_at": "2026-12-29",
-    "total_unique_questions": 109,
+    "total_unique_questions": 181,
     "breakdown_by_skill": {
-      "vocabulary": 48,
-      "grammar": 17,
-      "translation": 23,
-      "comprehension": 21
+      "vocabulary": 68,
+      "grammar": 43,
+      "translation": 37,
+      "comprehension": 33
     }
   },
   "questions": [
@@ -2330,6 +2329,1354 @@
       "source_files": [
         "14041201p4n494f753.pdf"
       ]
+    },
+    {
+      "id": "ar8_l05_x01",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "مترادف کلمهٔ «حَبيب» کدام است؟",
+      "options": [
+        "صَديق",
+        "عَدُوّ",
+        "بَعيد",
+        "غَريب"
+      ],
+      "answer": "صَديق",
+      "hint": "",
+      "explanation": "هر دو یعنی دوست.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x02",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "مفرد کلمهٔ «أَبصار» چیست؟",
+      "options": [
+        "باصِرَة",
+        "مُبصِر",
+        "بَصير",
+        "بَصَر"
+      ],
+      "answer": "بَصَر",
+      "hint": "",
+      "explanation": "أبصار یعنی دیدگان.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x03",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «جار» چیست؟",
+      "options": [
+        "پنجره",
+        "گردش",
+        "اشک",
+        "همسایه"
+      ],
+      "answer": "همسایه",
+      "hint": "",
+      "explanation": "جمع آن «جيران» است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x04",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «بِكُلِّ سُرور» چیست؟",
+      "options": [
+        "با ناراحتی",
+        "با کمال میل",
+        "با دقت زیاد",
+        "پس از اینکه"
+      ],
+      "answer": "با کمال میل",
+      "hint": "",
+      "explanation": "عبارت پذیرفتن با خوشحالی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x05",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ ذَهَبَ صَديقي إِلَى المَدرَسَةِ أَمسِ؛ لِأَنَّهُ مَريضٌ.»",
+      "options": [
+        "هَل",
+        "ما",
+        "مَن",
+        "أَينَ"
+      ],
+      "answer": "ما",
+      "hint": "",
+      "explanation": "«ما» فعل ماضی را منفی می‌کند.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x06",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "«ما» در جملهٔ «ما اسمُ صَديقِكَ؟» چه معنایی دارد؟",
+      "options": [
+        "کجا",
+        "چه کسی",
+        "پرسشی (چیست؟)",
+        "نفی (نیست)"
+      ],
+      "answer": "پرسشی (چیست؟)",
+      "hint": "",
+      "explanation": "پیش از اسم و در جملهٔ پرسشی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x07",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "«ما» در جملهٔ «ما كَتَبتُ رِسالَةً» چه نقشی دارد؟",
+      "options": [
+        "آینده ساخته است",
+        "فعل را منفی کرده است",
+        "سؤال پرسیده است",
+        "مالکیت را نشان می‌دهد"
+      ],
+      "answer": "فعل را منفی کرده است",
+      "hint": "",
+      "explanation": "ما + ماضی = ماضی منفی.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x08",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "شکل منفی فعل «خَرَجَتْ» کدام است؟",
+      "options": [
+        "لَن خَرَجَتْ",
+        "هَل خَرَجَتْ",
+        "ما خَرَجَتْ",
+        "سَوفَ خَرَجَتْ"
+      ],
+      "answer": "ما خَرَجَتْ",
+      "hint": "",
+      "explanation": "ماضی با «ما» منفی می‌شود.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x09",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «ما رَأَيتُ جاري في السّاحَةِ.» کدام است؟",
+      "options": [
+        "همسایه‌ام را در حیاط ندیدم.",
+        "همسایه‌ام در حیاط چه دید؟",
+        "همسایه‌ات را در حیاط ندیدی.",
+        "همسایه‌ام را در حیاط دیدم."
+      ],
+      "answer": "همسایه‌ام را در حیاط ندیدم.",
+      "hint": "",
+      "explanation": "«ما رأيتُ» یعنی ندیدم.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x10",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «جاءَ صَديقي بَعدَ دَقيقَتَينِ.» کدام است؟",
+      "options": [
+        "دوستانم دو دقیقه پیش آمدند.",
+        "دوستم بعد از چند دقیقه می‌رود.",
+        "دوستم بعد از دو دقیقه آمد.",
+        "دوستم دو ساعت بعد آمد."
+      ],
+      "answer": "دوستم بعد از دو دقیقه آمد.",
+      "hint": "",
+      "explanation": "«دقيقتين» مثنی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x11",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الصَّديقُ الصّادِقُ يَنصُرُ صَديقَهُ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "دوست راستگو دوستش را یاری می‌کند.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l05_x12",
+      "grade": 8,
+      "lesson": 5,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الجارُ هُوَ الَّذي بَيتُهُ بَعيدٌ جِدّاً عَن بَيتِنا.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "نادرست",
+      "hint": "",
+      "explanation": "همسایه خانه‌اش نزدیک است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x01",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «مَطار» چیست؟",
+      "options": [
+        "ایستگاه قطار",
+        "بندر",
+        "بازار",
+        "فرودگاه"
+      ],
+      "answer": "فرودگاه",
+      "hint": "",
+      "explanation": "مطار محل پرواز هواپیماست.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x02",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «حَقيبَة» چیست؟",
+      "options": [
+        "صندلی",
+        "پنجره",
+        "کیف، چمدان",
+        "بلیت"
+      ],
+      "answer": "کیف، چمدان",
+      "hint": "",
+      "explanation": "حقيبة برای بردن وسایل است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x03",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "متضاد کلمهٔ «ذَهاب» کدام است؟",
+      "options": [
+        "سَفَر",
+        "طَريق",
+        "إياب",
+        "خُروج"
+      ],
+      "answer": "إياب",
+      "hint": "",
+      "explanation": "رفت و برگشت.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x04",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «يا أَولادُ، لِماذا لا ........ الحَليبَ؟»",
+      "options": [
+        "تَشرَبنَ",
+        "تَشرَبونَ",
+        "يَشرَبونَ",
+        "تَشرَبينَ"
+      ],
+      "answer": "تَشرَبونَ",
+      "hint": "",
+      "explanation": "مخاطب جمع مذکر است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x05",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «يا بَناتُ، هَل ........ إِلَى السَّفَرِ؟»",
+      "options": [
+        "تَذهَبينَ",
+        "تَذهَبنَ",
+        "تَذهَبونَ",
+        "يَذهَبنَ"
+      ],
+      "answer": "تَذهَبنَ",
+      "hint": "",
+      "explanation": "مخاطب جمع مؤنث است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x06",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «أَيُّها الطّالِبانِ، ماذا ........؟»",
+      "options": [
+        "يَكتُبانِ",
+        "تَكتُبانِ",
+        "تَكتُبونَ",
+        "تَكتُبينَ"
+      ],
+      "answer": "تَكتُبانِ",
+      "hint": "",
+      "explanation": "مخاطب مثنی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x07",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "شکل منفی فعل «تَجلِسونَ» کدام است؟",
+      "options": [
+        "سَتَجلِسونَ",
+        "لا تَجلِسونَ",
+        "هَل تَجلِسونَ",
+        "ما جَلَستُم"
+      ],
+      "answer": "لا تَجلِسونَ",
+      "hint": "",
+      "explanation": "مضارع با «لا» منفی می‌شود.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x08",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ تُسافِرُ؟ لِأَنَّني أُحِبُّ الزِّيارَةَ.»",
+      "options": [
+        "كَم",
+        "لِماذا",
+        "أَينَ",
+        "مَتى"
+      ],
+      "answer": "لِماذا",
+      "hint": "",
+      "explanation": "پاسخ با «لأنّ» علت را می‌گوید.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x09",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «أَنتُم تُسافِرونَ بِالطّائِرَةِ.» کدام است؟",
+      "options": [
+        "ما با قطار سفر می‌کنیم.",
+        "آن‌ها با هواپیما سفر می‌کنند.",
+        "شما با هواپیما سفر می‌کنید.",
+        "شما با هواپیما سفر کردید."
+      ],
+      "answer": "شما با هواپیما سفر می‌کنید.",
+      "hint": "",
+      "explanation": "«تسافرون» مخاطب جمع است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x10",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «لِماذا لا تَأكُلينَ طَعامَكِ؟» کدام است؟",
+      "options": [
+        "چرا غذایت را نمی‌خوری؟",
+        "چرا غذایشان را نمی‌خورند؟",
+        "چرا غذایت را نخوردی؟",
+        "کجا غذایت را می‌خوری؟"
+      ],
+      "answer": "چرا غذایت را نمی‌خوری؟",
+      "hint": "",
+      "explanation": "مخاطب مفرد مؤنث و مضارع منفی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x11",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «المُسافِرُ يَركَبُ الطّائِرَةَ في المَطارِ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "سوار هواپیما شدن در فرودگاه است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l06_x12",
+      "grade": 8,
+      "lesson": 6,
+      "skill": "comprehension",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "کدام‌یک وسیلهٔ سفر است؟",
+      "options": [
+        "المَطار",
+        "الحَقيبَة",
+        "القِطار",
+        "الفُندُق"
+      ],
+      "answer": "القِطار",
+      "hint": "",
+      "explanation": "قطار وسیلهٔ نقلیه است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x01",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "متضاد کلمهٔ «واسِعَة» کدام است؟",
+      "options": [
+        "كَبيرَة",
+        "ضَيِّقَة",
+        "بَعيدَة",
+        "جَميلَة"
+      ],
+      "answer": "ضَيِّقَة",
+      "hint": "",
+      "explanation": "گسترده در برابر تنگ.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x02",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «غَد» چیست؟",
+      "options": [
+        "امروز",
+        "شب",
+        "دیروز",
+        "فردا"
+      ],
+      "answer": "فردا",
+      "hint": "",
+      "explanation": "غد روز بعد است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x03",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "متضاد کلمهٔ «صَباح» کدام است؟",
+      "options": [
+        "شَهر",
+        "مَساء",
+        "غَد",
+        "يَوم"
+      ],
+      "answer": "مَساء",
+      "hint": "",
+      "explanation": "صبح در برابر عصر.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x04",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "متضاد کلمهٔ «قَبل» کدام است؟",
+      "options": [
+        "بَعد",
+        "عِند",
+        "فَوق",
+        "أَمام"
+      ],
+      "answer": "بَعد",
+      "hint": "",
+      "explanation": "پیش در برابر پس.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x05",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ رَجَعتَ مِنَ السَّفَرِ؟ رَجَعتُ أَمسِ.»",
+      "options": [
+        "كَيفَ",
+        "مَن",
+        "أَينَ",
+        "مَتى"
+      ],
+      "answer": "مَتى",
+      "hint": "",
+      "explanation": "پاسخ، زمان است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x06",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ الطُّلّابُ إِلَى المَدرَسَةِ.»",
+      "options": [
+        "يَرجِعنَ",
+        "يَرجِعُ",
+        "تَرجِعونَ",
+        "يَرجِعونَ"
+      ],
+      "answer": "يَرجِعُ",
+      "hint": "",
+      "explanation": "فعلِ پیش از فاعلِ جمع، مفرد می‌آید.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x07",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «تَلعَبُ ........ في الحَديقَةِ.»",
+      "options": [
+        "الرِّجالُ",
+        "الأَولادُ",
+        "الطِّفلُ",
+        "البَناتُ"
+      ],
+      "answer": "البَناتُ",
+      "hint": "",
+      "explanation": "فعل مؤنث فاعل مؤنث می‌خواهد.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x08",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "کدام کلمه در پاسخ «مَتى» می‌آید؟",
+      "options": [
+        "صَباحاً",
+        "هُناكَ",
+        "مُحَمَّدٌ",
+        "بِالقِطارِ"
+      ],
+      "answer": "صَباحاً",
+      "hint": "",
+      "explanation": "متی دربارهٔ زمان است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x09",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «يَذهَبُ المُسافِرونَ إِلَى الفُندُقِ.» کدام است؟",
+      "options": [
+        "مسافران از هتل می‌آیند.",
+        "مسافران به هتل می‌روند.",
+        "مسافر به هتل می‌رود.",
+        "مسافران به هتل رفتند."
+      ],
+      "answer": "مسافران به هتل می‌روند.",
+      "hint": "",
+      "explanation": "فعل مفرد پیش از فاعل جمع، جمع ترجمه می‌شود.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x10",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «سَأُسافِرُ في الشَّهرِ القادِمِ.» کدام است؟",
+      "options": [
+        "ماه آینده سفر خواهی کرد.",
+        "ماه آینده سفر خواهم کرد.",
+        "ماه گذشته سفر کردم.",
+        "هفتهٔ آینده سفر خواهم کرد."
+      ],
+      "answer": "ماه آینده سفر خواهم کرد.",
+      "hint": "",
+      "explanation": "«القادم» یعنی آینده.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x11",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الشَّمسُ تَطلُعُ صَباحاً.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "خورشید صبح طلوع می‌کند.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l07_x12",
+      "grade": 8,
+      "lesson": 7,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «أَمسِ هُوَ اليَومُ الَّذي بَعدَ اليَومِ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "نادرست",
+      "hint": "",
+      "explanation": "أمس یعنی دیروز.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x01",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «الاِعتِمادُ عَلَى النَّفسِ» چیست؟",
+      "options": [
+        "کمک به دیگران",
+        "احترام به همسایه",
+        "اعتمادبه‌نفس (تکیه بر خود)",
+        "خوش‌اخلاقی"
+      ],
+      "answer": "اعتمادبه‌نفس (تکیه بر خود)",
+      "hint": "",
+      "explanation": "نفس در اینجا یعنی خود.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x02",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "متضاد کلمهٔ «نَجاح» کدام است؟",
+      "options": [
+        "فَشَل",
+        "فَرَح",
+        "سَعي",
+        "عَمَل"
+      ],
+      "answer": "فَشَل",
+      "hint": "",
+      "explanation": "موفقیت در برابر شکست.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x03",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "مترادف کلمهٔ «سَعي» کدام است؟",
+      "options": [
+        "اِجتِهاد",
+        "نَوم",
+        "حُزن",
+        "كَسَل"
+      ],
+      "answer": "اِجتِهاد",
+      "hint": "",
+      "explanation": "هر دو یعنی تلاش.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x04",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «هُمُ الفَلّاحونَ؛ هُم ........ في المَزرَعَةِ.»",
+      "options": [
+        "يَعمَلانِ",
+        "يَعمَلنَ",
+        "تَعمَلونَ",
+        "يَعمَلونَ"
+      ],
+      "answer": "يَعمَلونَ",
+      "hint": "",
+      "explanation": "ضمیر «هم» است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x05",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «هُنَّ ........ دُروسَهُنَّ.»",
+      "options": [
+        "تَكتُبنَ",
+        "تَكتُبانِ",
+        "يَكتُبنَ",
+        "يَكتُبونَ"
+      ],
+      "answer": "يَكتُبنَ",
+      "hint": "",
+      "explanation": "ضمیر «هنّ» است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x06",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «هاتانِ البِنتانِ ........ الدَّرسَ.»",
+      "options": [
+        "تَقرَآنِ",
+        "تَقرَئينَ",
+        "يَقرَأنَ",
+        "يَقرَآنِ"
+      ],
+      "answer": "تَقرَآنِ",
+      "hint": "",
+      "explanation": "غایب مثنای مؤنث با «تـ» می‌آید.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x07",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «هٰذانِ الوَلَدانِ ........ بِالكُرَةِ.»",
+      "options": [
+        "تَلعَبانِ",
+        "يَلعَبونَ",
+        "يَلعَبانِ",
+        "يَلعَبنَ"
+      ],
+      "answer": "يَلعَبانِ",
+      "hint": "",
+      "explanation": "غایب مثنای مذکر است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x08",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "فعل «يَنصُرونَ» مربوط به کدام ضمیر است؟",
+      "options": [
+        "نَحنُ",
+        "أَنتُم",
+        "هُنَّ",
+        "هُم"
+      ],
+      "answer": "هُم",
+      "hint": "",
+      "explanation": "یـ ... ونَ جمع مذکر غایب است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x09",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «هُم يَعتَمِدونَ عَلى أَنفُسِهِم.» کدام است؟",
+      "options": [
+        "آن‌ها به خودشان تکیه کردند.",
+        "شما به خودتان تکیه می‌کنید.",
+        "آن‌ها به دیگران تکیه می‌کنند.",
+        "آن‌ها به خودشان تکیه می‌کنند."
+      ],
+      "answer": "آن‌ها به خودشان تکیه می‌کنند.",
+      "hint": "",
+      "explanation": "فعل مضارع غایب جمع است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x10",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «المُؤمِناتُ يَعمَلنَ الصّالِحاتِ.» کدام است؟",
+      "options": [
+        "زنان باایمان کارهای شایسته انجام می‌دهند.",
+        "زنان باایمان باید استراحت کنند.",
+        "مردان باایمان کارهای شایسته انجام می‌دهند.",
+        "زنان باایمان کار شایسته انجام دادند."
+      ],
+      "answer": "زنان باایمان کارهای شایسته انجام می‌دهند.",
+      "hint": "",
+      "explanation": "«يعملن» جمع مؤنث غایب است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x11",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الإِنسانُ النّاجِحُ يَعتَمِدُ عَلى نَفسِهِ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "تکیه بر خود از عوامل موفقیت است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l08_x12",
+      "grade": 8,
+      "lesson": 8,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الكَسَلُ مِفتاحُ النَّجاحِ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "نادرست",
+      "hint": "",
+      "explanation": "تنبلی مانع موفقیت است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x01",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «سَفرَة عِلمِيَّة» چیست؟",
+      "options": [
+        "کلاس درس",
+        "مسابقهٔ علمی",
+        "گردش علمی",
+        "کتاب علمی"
+      ],
+      "answer": "گردش علمی",
+      "hint": "",
+      "explanation": "سفرة یعنی سفر و گردش.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x02",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «حافِلَة» چیست؟",
+      "options": [
+        "کشتی",
+        "اتوبوس",
+        "هواپیما",
+        "دوچرخه"
+      ],
+      "answer": "اتوبوس",
+      "hint": "",
+      "explanation": "وسیلهٔ رایج اردو.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x03",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «مَتحَف» چیست؟",
+      "options": [
+        "ورزشگاه",
+        "موزه",
+        "کتابخانه",
+        "آزمایشگاه"
+      ],
+      "answer": "موزه",
+      "hint": "",
+      "explanation": "محل نگهداری آثار.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x04",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ تَذهَبُ إِلَى المَدرَسَةِ؟ بِالحافِلَةِ.»",
+      "options": [
+        "مَتى",
+        "مَن",
+        "كَيفَ",
+        "كَم"
+      ],
+      "answer": "كَيفَ",
+      "hint": "",
+      "explanation": "پاسخ، چگونگی را می‌گوید.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x05",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «........ أَبي مَزرَعَةٌ صَغيرَةٌ.»",
+      "options": [
+        "مِن",
+        "عِندَ",
+        "عَلى",
+        "في"
+      ],
+      "answer": "عِندَ",
+      "hint": "",
+      "explanation": "«عند» مالکیت را نشان می‌دهد.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x06",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "ترجمهٔ «لي أُختٌ» کدام است؟",
+      "options": [
+        "خواهرم کجاست؟",
+        "خواهرت نزد من است.",
+        "برای خواهرم است.",
+        "خواهری دارم."
+      ],
+      "answer": "خواهری دارم.",
+      "hint": "",
+      "explanation": "«لـ» به معنای داشتن است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x07",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "در کدام جمله مالکیت بیان شده است؟",
+      "options": [
+        "كَيفَ حالُكَ؟",
+        "عِندي قَلَمٌ.",
+        "هُم يَلعَبونَ.",
+        "ذَهَبتُ صَباحاً."
+      ],
+      "answer": "عِندي قَلَمٌ.",
+      "hint": "",
+      "explanation": "«عندي» یعنی دارم.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x08",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «كَيفَ كانَتِ السَّفرَةُ العِلمِيَّةُ؟» کدام است؟",
+      "options": [
+        "گردش علمی چگونه بود؟",
+        "گردش علمی کجا بود؟",
+        "گردش علمی کی بود؟",
+        "گردش علمی چگونه خواهد بود؟"
+      ],
+      "answer": "گردش علمی چگونه بود؟",
+      "hint": "",
+      "explanation": "«کیف» یعنی چگونه.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x09",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «عِندَنا مَكتَبَةٌ كَبيرَةٌ.» کدام است؟",
+      "options": [
+        "کتابخانهٔ بزرگی داریم.",
+        "کتاب بزرگی داریم.",
+        "کتابخانهٔ بزرگی دارند.",
+        "نزد کتابخانهٔ بزرگ هستیم."
+      ],
+      "answer": "کتابخانهٔ بزرگی داریم.",
+      "hint": "",
+      "explanation": "«عندنا» یعنی داریم.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x10",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «لِلطّالِباتِ مُختَبَرٌ جَديدٌ.» کدام است؟",
+      "options": [
+        "آزمایشگاه دانش‌آموزان قدیمی است.",
+        "دانش‌آموزان آزمایشگاه جدیدی دارند.",
+        "دانش‌آموزان به آزمایشگاه جدید رفتند.",
+        "دانش‌آموزان کتابخانهٔ جدیدی دارند."
+      ],
+      "answer": "دانش‌آموزان آزمایشگاه جدیدی دارند.",
+      "hint": "",
+      "explanation": "«لـ» مالکیت را می‌رساند.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x11",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «نُشاهِدُ الآثارَ القَديمَةَ في المَتحَفِ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "موزه جای آثار قدیمی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l09_x12",
+      "grade": 8,
+      "lesson": 9,
+      "skill": "comprehension",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "پاسخ مناسب «كَيفَ حالُكَ؟» کدام است؟",
+      "options": [
+        "السّاعَةُ العاشِرَةُ.",
+        "عِندي كِتابٌ.",
+        "أَنا مِن إيرانَ.",
+        "أَنا بِخَيرٍ."
+      ],
+      "answer": "أَنا بِخَيرٍ.",
+      "hint": "",
+      "explanation": "پرسش دربارهٔ حال است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x01",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "عدد ترتیبی «ثَلاثَة» کدام است؟",
+      "options": [
+        "الرّابِع",
+        "الثّالِث",
+        "الثّاني",
+        "الثّامِن"
+      ],
+      "answer": "الثّالِث",
+      "hint": "",
+      "explanation": "ثالث یعنی سوم.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x02",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «الخامِس» چیست؟",
+      "options": [
+        "پنجاه",
+        "ششم",
+        "پنج",
+        "پنجم"
+      ],
+      "answer": "پنجم",
+      "hint": "",
+      "explanation": "وزن فاعل عدد ترتیبی می‌سازد.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x03",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "vocabulary",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "معنای کلمهٔ «رُبع» چیست؟",
+      "options": [
+        "چهل",
+        "نیم",
+        "یک‌چهارم",
+        "چهارم"
+      ],
+      "answer": "یک‌چهارم",
+      "hint": "",
+      "explanation": "ربع ساعت یعنی پانزده دقیقه.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x04",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "کدام کلمه عدد ترتیبی نیست؟",
+      "options": [
+        "الخامِسَة",
+        "العاشِر",
+        "الثّامِنَة",
+        "ثَمانِيَة"
+      ],
+      "answer": "ثَمانِيَة",
+      "hint": "",
+      "explanation": "ثمانية عدد اصلی است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x05",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «أَنا في الصَّفِّ .........»",
+      "options": [
+        "الثّامِنِ",
+        "الثَّمانينَ",
+        "الثّامِنَةِ",
+        "ثَمانِيَة"
+      ],
+      "answer": "الثّامِنِ",
+      "hint": "",
+      "explanation": "«الصّف» مذکر است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x06",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "گزینهٔ مناسب را انتخاب کنید: «هِيَ الطّالِبَةُ ........ في المُسابَقَةِ.»",
+      "options": [
+        "الثّاني",
+        "الأولى",
+        "الأَوَّلُ",
+        "واحِد"
+      ],
+      "answer": "الأولى",
+      "hint": "",
+      "explanation": "«الطالبة» مؤنث است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x07",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "grammar",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "یومُ «الأَحَد» کدام روز هفته است؟",
+      "options": [
+        "پنج‌شنبه",
+        "دوشنبه",
+        "شنبه",
+        "یک‌شنبه"
+      ],
+      "answer": "یک‌شنبه",
+      "hint": "",
+      "explanation": "السبت، الأحد، الاثنين...",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x08",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "«ساعت هفت» به عربی کدام است؟",
+      "options": [
+        "السّاعَةُ السّابِعَةُ",
+        "السّاعَةُ سَبعَة",
+        "سَبعُ ساعاتٍ",
+        "السّاعَةُ السّابِع"
+      ],
+      "answer": "السّاعَةُ السّابِعَةُ",
+      "hint": "",
+      "explanation": "برای ساعت، عدد ترتیبی مؤنث می‌آید.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x09",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «السّاعَةُ الثّامِنَةُ وَ النِّصفُ.» کدام است؟",
+      "options": [
+        "ساعت هشت و نیم است.",
+        "ساعت نه و نیم است.",
+        "ساعت هشت و ربع است.",
+        "هشت ساعت و نیم است."
+      ],
+      "answer": "ساعت هشت و نیم است.",
+      "hint": "",
+      "explanation": "«النصف» یعنی نیم.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x10",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "translation",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "ترجمهٔ درست «السّاعَةُ العاشِرَةُ إِلّا رُبعاً.» کدام است؟",
+      "options": [
+        "ساعت یک ربع به ده است.",
+        "ساعت یک ربع به یازده است.",
+        "ساعت ده و ربع است.",
+        "ساعت ده و نیم است."
+      ],
+      "answer": "ساعت یک ربع به ده است.",
+      "hint": "",
+      "explanation": "«إلّا» یعنی مانده به.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x11",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «اليَومُ أَربَعٌ وَ عِشرونَ ساعَةً.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "درست",
+      "hint": "",
+      "explanation": "هر شبانه‌روز ۲۴ ساعت است.",
+      "source_files": []
+    },
+    {
+      "id": "ar8_l10_x12",
+      "grade": 8,
+      "lesson": 10,
+      "skill": "comprehension",
+      "type": "true_false",
+      "difficulty": "easy",
+      "question": "بر اساس واقعیت: «الجُمُعَةُ أَوَّلُ يَومٍ في الأُسبوعِ في إيرانَ.»",
+      "options": [
+        "درست",
+        "نادرست"
+      ],
+      "answer": "نادرست",
+      "hint": "",
+      "explanation": "اولین روز هفته «السبت» است.",
+      "source_files": []
     }
   ]
 }
